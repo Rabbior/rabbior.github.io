@@ -1,0 +1,9 @@
+body {
+    background: black;
+    color: lime;
+}
+pre {
+    border: 2px solid lime;
+    border-radius: 10px;
+    padding: 15px;
+}
