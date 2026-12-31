@@ -1,13 +1,32 @@
-body {
-    background: black;
-    color: lime;
-    margin: 0;
-    padding: 20px;
-    min-height: 100vh;
-    border: 5px solid lime;
+* {
+    box-sizing: border-box;
 }
+
+body {
+    background: #0a0f0a;
+    color: #c8e6c8;
+    font-family: monospace;
+    max-width: 1000px;
+    margin: 0 auto;
+    padding: 40px 20px;
+}
+
+h1 {
+    color: #7dff5a;
+    text-shadow: 0 0 15px #7dff5a80;
+}
+
+p {
+    color: #ffd84d;
+    border-left: 4px solid #ffd84d;
+    padding-left: 15px;
+}
+
 pre {
-    border: 2px solid blue;
+    background: #111a11;
+    border: 1px solid #2f5a2f;
     border-radius: 10px;
-    padding: 15px;
+    padding: 20px;
+    line-height: 1.6;
+    overflow-x: auto;
 }
