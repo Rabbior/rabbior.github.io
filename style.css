@@ -16,7 +16,7 @@ h1 {
     text-shadow: 0 0 15px #7dff5a80;
 }
 
-p {
+.warning {
     color: #ffd84d;
     border-left: 4px solid #ffd84d;
     padding-left: 15px;
