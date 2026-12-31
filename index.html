@@ -1,6 +1,6 @@
 <meta charset="utf-8">
 <link rel="stylesheet" href="style.css?v=2">
-<h1>WEBSITE IN DEV (v0.04)</h1>
+<h1>WEBSITE IN DEV (v0.05)</h1>
 <p><strong>⚠️ The compiler is not finished yet: this code does not compile for now</strong></p>
 <pre><code>^^I am a comment
 init function main = {  ^^ main is an initialized function called automatically when the program starts
@@ -8,7 +8,9 @@ init function main = {  ^^ main is an initialized function called automatically 
 
     init int32 myNumber = 95;  ^^ 32-bit integer (int is 64-bit by default)
     log(myNumber);  ^^ print the value of myNumber (95) in the console
-
+    
+    
+    ^^Operations
     log(5 + 5);  ^^ addition: 10
     log(5 - 3);  ^^ subtraction: 2
     log(5 * 5);  ^^ multiplication: 25
@@ -16,3 +18,8 @@ init function main = {  ^^ main is an initialized function called automatically 
     log(5 ^ 2);  ^^ exponent: 25
 
 };  ^^ end of main, the ; is required</code></pre>
+
+<p><strong>❓ What is RabbiorLang? 🐇☢️ </strong></p>
+<p>RabbiorLang is a low-level programming language. Its files end in <code>.rbl</code>.</p>
+<p>Its compiler is called <strong>rabbiorob</strong>. It is written in Rust and is designed to turn your code directly into a binary without going through C.</p>
+<p>Why <code>^^</code> for comments? Because they are rabbit ears.</p>
