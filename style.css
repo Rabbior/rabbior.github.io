@@ -1,9 +1,13 @@
 body {
     background: black;
     color: lime;
+    margin: 0;
+    padding: 20px;
+    min-height: 100vh;
+    border: 5px solid lime;
 }
 pre {
-    border: 2px solid lime;
+    border: 2px solid blue;
     border-radius: 10px;
     padding: 15px;
 }
